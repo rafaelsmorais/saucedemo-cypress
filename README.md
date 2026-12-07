@@ -64,9 +64,14 @@ cypress/
     login.cy.js        # CT01–CT05
     carrinho.cy.js     # CT06–CT10
     checkout.cy.js     # CT11–CT15
+  fixtures/
+    usuarios.json      # Credenciais dos cenários de login
+    produtos.json      # Identificadores, nomes e preços esperados
+    comprador.json     # Dados fictícios do checkout
   support/
-    e2e.js             # Suporte global
-    loja.js            # Massa e operações compartilhadas
+    e2e.js             # Carrega os custom commands
+    commands.js        # Operações reutilizáveis com Cypress.Commands.add
+    seletores.js       # Seletores exportados e agrupados por área
 cypress.config.js
 package.json
 package-lock.json

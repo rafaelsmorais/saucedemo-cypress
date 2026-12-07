@@ -1,0 +1,12 @@
+{
+  "mochila": {
+    "nome": "Sauce Labs Backpack",
+    "id": "sauce-labs-backpack",
+    "preco": 29.99
+  },
+  "camiseta": {
+    "nome": "Sauce Labs Bolt T-Shirt",
+    "id": "sauce-labs-bolt-t-shirt",
+    "preco": 15.99
+  }
+}
